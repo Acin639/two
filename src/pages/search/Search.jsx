@@ -3,7 +3,7 @@ import SearchBar from '../../components/searcher/SearchBar.jsx';
 import Results from '../../components/searcher/Results.jsx';
 import './Search.css';
 import wand from '../../assets/wand_blue.svg'
-import close from '../../assets/close.svg'
+import close from '../../assets/arrow_left.svg'
 import back from '../../assets/arrow_left.svg'
 import { useNavigate, useParams } from 'react-router-dom'
 
