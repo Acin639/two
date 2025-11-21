@@ -3,7 +3,7 @@ import Home from "./pages/Home/Home.jsx"
 import Landing from "./pages/landing/Landing.jsx"
 import Search from "./pages/search/Search.jsx"
 import Stream from "./pages/stream/Stream.jsx"
-import Geneve from "./pages/ask-geneve/Geneve.jsx"
+//import Geneve from "./pages/ask-geneve/Geneve.jsx"
 
 import { Routes, Route, useNavigate } from 'react-router-dom'
 import Login from './pages/Login/Login.jsx'
